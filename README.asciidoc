@@ -2,7 +2,7 @@
 
 image:https://badges.gitter.im/johncarl81/transfuse.svg[link="https://gitter.im/johncarl81/transfuse?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge"]
 image:https://travis-ci.org/johncarl81/transfuse.png?branch=master["Build Status", link="https://travis-ci.org/johncarl81/transfuse"]
-image:https://maven-badges.herokuapp.com/maven-central/org.androidtransfuse/transfuse-api/badge.svg["Maven Central", link="https://maven-badges.herokuapp.com/maven-central/org.androidtransfuse/transfuse-api"]
+image:https://img.shields.io/maven-central/v/org.androidtransfuse/transfuse-api["Maven Central", link="https://central.sonatype.com/artifact/org.androidtransfuse/transfuse-api"]
 
 Transfuse is a Java Dependency Injection (DI) and integration library geared specifically for the Google Android API.
 
